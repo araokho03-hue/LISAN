@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">لِسَان - LISAN</string>
+    <string name="app_tagline">تعلم اليوم، وتحدث بثقة غداً</string>
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_learn">التعلم</string>
+    <string name="nav_tutor">الأستاذ</string>
+    <string name="nav_practice">تدريب</string>
+    <string name="nav_profile">حسابي</string>
+    <string name="ai_requires_firebase_notice">ميزة الذكاء الاصطناعي الحية تتطلب تفعيل Firebase AI Logic. الردود التالية نماذج تجريبية توضيحية.</string>
+    <string name="cd_speak_text">استمع للنطق</string>
+    <string name="cd_voice_input">تسجيل صوتي</string>
+    <string name="cd_back">رجوع</string>
+    <string name="cd_bookmark">حفظ الكلمة</string>
+    <string name="cd_download_lesson">تنزيل للعمل دون إنترنت</string>
+    <string name="cd_theme_toggle">تبديل الوضع الداكن والفاتح</string>
+    <string name="cd_admin_panel">لوحة التحكم الإدارية</string>
+    <string name="cd_tutor_avatar">الأستاذ الذكي لِسَان</string>
+    <string name="cd_home_hero">خلفية منصة لسان لتعليم اللغات</string>
+</resources>

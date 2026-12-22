@@ -1,0 +1,6 @@
+{
+  "name": "لِسَان - LISAN",
+  "description": "منصة تعليم اللغات الذكية لتعلم الإنجليزية والفرنسية من A1 إلى C2 مع الأستاذ الذكي LISAN AI",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
